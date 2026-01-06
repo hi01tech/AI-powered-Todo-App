@@ -1,55 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All principles and sections
+Removed sections: N/A
+Templates requiring updates: ⚠ pending (.specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md)
+Follow-up TODOs: None
+-->
+# AI-Native Multi-Phase Todo Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Correctness and Predictability Over Complexity
+Prioritize deterministic, reliable behavior over complex features; Ensure predictable outcomes in all phases of development
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clean Evolution from Console App to Cloud-Native System
+Design architecture to support smooth progression from in-memory console app to distributed cloud system; Maintain backward compatibility during phase transitions
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Clear Separation of Domain, Application, and Infrastructure
+Maintain distinct boundaries between business logic, application services, and infrastructure concerns; Enable independent testing and evolution of each layer
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### AI Augments Functionality Without Bypassing Core Logic
+Use AI as an enhancement layer that operates through validated interfaces; Preserve core business logic integrity and deterministic behavior
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Deterministic Behavior in Early Phases
+Ensure consistent, predictable behavior in early development phases before introducing complexity; Maintain testable business logic independent of I/O operations
 
-### [PRINCIPLE_6_NAME]
+### Explicit State Management
+Use explicit state management patterns that evolve from in-memory storage to database to distributed systems; Maintain clear state transition strategies across phases
 
+## Phase Constraints and Engineering Standards
 
-[PRINCIPLE__DESCRIPTION]
+Phase I: Python-only, in-memory storage, command-based CRUD operations; Phase II: Next.js frontend, FastAPI backend, SQLModel with Neon PostgreSQL; Phase III: OpenAI ChatKit, Agents SDK, MCP SDK with AI validation; Phase IV: Docker, Minikube, Helm with stateless services; Phase V: DigitalOcean DOKS, Kafka and Dapr for scalability
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Quality Standards and Success Criteria
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Clear documentation per phase, automated tests appropriate to each phase, no hidden state or unused abstractions; Each phase runs independently, smooth upgrade path across phases, AI improves usability without harming correctness
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all development decisions for the AI-Native Multi-Phase Todo Application. All phases must adhere to the core principles. Amendments require explicit documentation and approval. Each phase must maintain compatibility with previous phases while enabling future evolution.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-04 | **Last Amended**: 2026-01-04
